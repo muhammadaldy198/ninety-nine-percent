@@ -6,6 +6,7 @@ import os
 # Session expired, the upload had reached ninety-nine percent.
 # A progress bar restarting carries the sting after the code.
 # The last word stays encore with nothing after it.
+# The reader who just watched the bar fill supplies the wince.
 
 
 def notice_text() -> str:
